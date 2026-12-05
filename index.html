@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Akezo · Japanese Massage Therapy</title>
-<meta name="theme-color" content="#3A2A22">
+<meta name="theme-color" content="#C3A983">
 <meta name="description" content="Akezo is a Japanese massage studio offering shiatsu, hot stone, kobido and reflexology treatments by appointment.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero.jpg?v=3">
+<link rel="preload" as="image" href="img/hero-poster.jpg?v=4">
 <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
@@ -25,11 +25,11 @@
       <li><a href="#services">Services</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#products">Products</a></li>
-      <li><a href="#book" class="pill pill--light">Book</a></li>
+      <li><a href="#book" class="pill">Book</a></li>
     </ul>
   </nav>
   <div class="hero__body">
-    <p class="eyebrow">Japanese massage · By appointment</p>
+    <p class="eyebrow">Physiotherapy massage · By appointment</p>
     <h1>Unhurried hands, <br>a mind at rest.</h1>
     <p class="hero__lede">Shiatsu, hot stone and kobido rituals rooted in Japanese tradition, designed to leave you loose, quiet and restored.</p>
     <div class="actions">
@@ -44,15 +44,14 @@
 
   <section class="section" id="services" aria-labelledby="svc-h">
     <div class="head">
-      <h2 id="svc-h">Our top services</h2>
-      <a href="#book" class="pill">All services</a>
+      <h2 id="svc-h">Our services</h2>
+      <a href="#book" class="pill">Book a session</a>
     </div>
-    <ul class="rail" role="list">
-      <li class="svc"><img src="img/svc-1.jpg?v=3" style="object-position:72% 50%" alt="Practitioner giving a shiatsu shoulder massage" width="440" height="390" loading="lazy"><h3>Shiatsu</h3></li>
-      <li class="svc"><img src="img/svc-2.jpg?v=3" style="object-position:52% 50%" alt="Warm basalt stones placed along a client's back" width="440" height="390" loading="lazy"><h3>Hot stone</h3></li>
-      <li class="svc"><img src="img/svc-3.jpg?v=3" style="object-position:45% 50%" alt="Head and scalp massage" width="440" height="390" loading="lazy"><h3>Head &amp; scalp</h3></li>
-      <li class="svc"><img src="img/svc-4.jpg?v=3" style="object-position:42% 50%" alt="Foot reflexology with a warm towel" width="440" height="390" loading="lazy"><h3>Reflexology</h3></li>
-      <li class="svc"><img src="img/svc-5.jpg?v=3" style="object-position:40% 50%" alt="Kobido facial massage with a jade roller" width="896" height="392" loading="lazy"><h3>Kobido facial</h3></li>
+    <ul class="groups" role="list">
+      <li class="svc"><img src="img/svc-full.jpg?v=5" alt="Full-body muscle anatomy illustration" width="600" height="800" loading="lazy"><div class="svc__body"><h3>Full body</h3><ul class="svc__list"><li>Body assessment<span>Profile setup and body data to plan your care</span></li><li>Assessed target &amp; trial<span>A first session focused on your assessed target areas</span></li></ul></div></li>
+      <li class="svc"><img src="img/svc-head.jpg?v=5" alt="Head and neck muscle anatomy illustration" width="600" height="800" loading="lazy"><div class="svc__body"><h3>Head</h3><ul class="svc__list"><li>Head massage<span>For migraine relief and hair and scalp reactivation</span></li><li>Red light therapy</li></ul></div></li>
+      <li class="svc"><img src="img/svc-face.jpg?v=5" alt="Facial muscle anatomy illustration" width="600" height="800" loading="lazy"><div class="svc__body"><h3>Face</h3><ul class="svc__list"><li>Deep sleep facial</li><li>Restructuring</li><li>Red light therapy</li></ul></div></li>
+      <li class="svc"><img src="img/svc-body.jpg?v=5" alt="Back and torso muscle anatomy illustration" width="600" height="800" loading="lazy"><div class="svc__body"><h3>Body</h3><ul class="svc__list"><li>Physio massage</li><li>Lymphatic drainage massage</li><li>Pre- and post-pregnancy massage</li><li>Oil massage</li><li>Preventative<span>Mobility training and preventative massage</span></li><li>Rehabilitation &amp; recovery<span>Intensive treatment for sport and athlete injuries</span></li><li>Red light therapy</li></ul></div></li>
     </ul>
   </section>
 
@@ -141,7 +140,7 @@
 </footer>
 
 <script>
-const hv=document.querySelector('.hero__video');if(hv&&matchMedia('(prefers-reduced-motion: reduce)').matches)hv.remove();
+const hv=document.querySelector('.hero__video');if(hv&&matchMedia('(prefers-reduced-motion: reduce)').matches){hv.removeAttribute('autoplay');hv.pause()}
 const tabs=[...document.querySelectorAll('[role=tab]')];
 function show(t){tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});t.focus()}
 tabs.forEach((t,i)=>{t.onclick=()=>show(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)show(tabs[(i+d+tabs.length)%tabs.length])}});
