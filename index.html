@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akezo · Japanese Massage Therapy</title>
+<meta name="description" content="Akezo is a Japanese massage studio offering shiatsu, hot stone, kobido and reflexology treatments by appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="logo">Akezo</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#book" class="pill pill--light">Book</a></li>
+    </ul>
+  </nav>
+  <div class="hero__body">
+    <p class="eyebrow">Japanese massage · By appointment</p>
+    <h1>Unhurried hands, <br>a mind at rest.</h1>
+    <p class="hero__lede">Shiatsu, hot stone and kobido rituals rooted in Japanese tradition, designed to leave you loose, quiet and restored.</p>
+    <div class="actions">
+      <a href="#book" class="btn">Book an appointment</a>
+      <a href="#services" class="btn btn--ghost">Explore services</a>
+    </div>
+  </div>
+</header>
+
+<div class="frame">
+<main class="sheet">
+
+  <section class="section" id="services" aria-labelledby="svc-h">
+    <div class="head">
+      <h2 id="svc-h">Our top services</h2>
+      <a href="#book" class="pill">All services</a>
+    </div>
+    <ul class="rail" role="list">
+      <li class="svc"><img src="img/svc-1.jpg" alt="Practitioner giving a shiatsu shoulder massage" width="900" height="1200" loading="lazy"><h3>Shiatsu</h3></li>
+      <li class="svc"><img src="img/svc-2.jpg" alt="Warm basalt stones placed along a client's back" width="900" height="1200" loading="lazy"><h3>Hot stone</h3></li>
+      <li class="svc"><img src="img/svc-3.jpg" alt="Head and scalp massage" width="900" height="1200" loading="lazy"><h3>Head &amp; scalp</h3></li>
+      <li class="svc"><img src="img/svc-4.jpg" alt="Foot reflexology with a warm towel" width="900" height="1200" loading="lazy"><h3>Reflexology</h3></li>
+      <li class="svc"><img src="img/svc-5.jpg" alt="Kobido facial massage with a jade roller" width="900" height="1200" loading="lazy"><h3>Kobido facial</h3></li>
+    </ul>
+  </section>
+
+  <section class="section about" id="about" aria-labelledby="about-h">
+    <div class="about__panel">
+      <div class="about__text">
+        <h2 id="about-h">About Akezo</h2>
+        <p>Akezo means “opening up.” Each session follows the Japanese approach to bodywork: slow, rhythmic pressure along the body’s meridians to release tension and invite the nervous system to settle.</p>
+        <p>Our therapists are trained in shiatsu and kobido, and every treatment room is kept calm, warm and simple, with hinoki wood, soft linen and natural light.</p>
+      </div>
+    </div>
+    <img class="about__img" src="img/about.jpg" alt="Sunlit treatment room with a futon massage bed and plant shadows" width="1200" height="1500" loading="lazy">
+  </section>
+
+  <section class="section book" id="book" aria-labelledby="book-h">
+    <h2 id="book-h" class="center">Book an appointment</h2>
+    <div class="tabs" role="tablist" aria-label="Packages">
+      <button role="tab" id="t-silver" aria-controls="p-silver" aria-selected="false" tabindex="-1">Silver</button>
+      <button role="tab" id="t-diamond" aria-controls="p-diamond" aria-selected="true">Diamond</button>
+      <button role="tab" id="t-gold" aria-controls="p-gold" aria-selected="false" tabindex="-1">Gold</button>
+    </div>
+
+    <div class="pkg" role="tabpanel" id="p-silver" aria-labelledby="t-silver" hidden>
+      <img src="img/book-2.jpg" alt="Shiatsu session on white linen" width="900" height="1200" loading="lazy">
+      <div class="pkg__body">
+        <h3>Silver</h3>
+        <p>A 60-minute shiatsu session to reset tight shoulders, neck and back.</p>
+        <ul class="checks"><li>60-minute shiatsu</li><li>Warm towel ritual</li><li>Hojicha tea after</li></ul>
+        <p class="price">$95</p>
+        <a href="mailto:hello@akezo.com?subject=Silver%20booking" class="btn btn--sm">Reserve</a>
+      </div>
+    </div>
+
+    <div class="pkg" role="tabpanel" id="p-diamond" aria-labelledby="t-diamond">
+      <img src="img/book-1.jpg" alt="Cedar soaking tub beside a window with leaf shadows" width="900" height="1200" loading="lazy">
+      <div class="pkg__body">
+        <h3>Diamond</h3>
+        <p>Our signature ritual: a cedar soak followed by full-body shiatsu and kobido facial.</p>
+        <ul class="checks"><li>Cedar soak, 20 minutes</li><li>90-minute shiatsu and kobido</li><li>Private room and tea service</li></ul>
+        <p class="price">$240</p>
+        <a href="mailto:hello@akezo.com?subject=Diamond%20booking" class="btn btn--sm">Reserve</a>
+      </div>
+    </div>
+
+    <div class="pkg" role="tabpanel" id="p-gold" aria-labelledby="t-gold" hidden>
+      <img src="img/book-3.jpg" alt="Tatami room with heated stones and a teapot" width="900" height="1200" loading="lazy">
+      <div class="pkg__body">
+        <h3>Gold</h3>
+        <p>Deep warmth for tired muscles: hot stone massage with head and scalp release.</p>
+        <ul class="checks"><li>75-minute hot stone</li><li>Head and scalp massage</li><li>Hojicha tea after</li></ul>
+        <p class="price">$160</p>
+        <a href="mailto:hello@akezo.com?subject=Gold%20booking" class="btn btn--sm">Reserve</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products" aria-labelledby="prod-h">
+    <div class="head">
+      <h2 id="prod-h">Spa products</h2>
+      <a href="mailto:hello@akezo.com?subject=Products" class="pill">Ask in studio</a>
+    </div>
+    <ul class="rail rail--products" role="list">
+      <li class="prod"><div class="tile"><img src="img/p-1.png" alt="" width="600" height="600" loading="lazy"></div><h3>Massage oil</h3><p>$28</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-2.png" alt="" width="600" height="600" loading="lazy"></div><h3>Incense set</h3><p>$18</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-3.png" alt="" width="600" height="600" loading="lazy"></div><h3>River stones</h3><p>$34</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-4.png" alt="" width="600" height="600" loading="lazy"></div><h3>Linen towel</h3><p>$22</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-5.png" alt="" width="600" height="600" loading="lazy"></div><h3>Hinoki bath salt</h3><p>$24</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-6.png" alt="" width="600" height="600" loading="lazy"></div><h3>Yuzu balm</h3><p>$19</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-7.png" alt="" width="600" height="600" loading="lazy"></div><h3>Cotton yukata</h3><p>$68</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-8.png" alt="" width="600" height="600" loading="lazy"></div><h3>Dried pampas</h3><p>$15</p></li>
+      <li class="prod"><div class="tile"><img src="img/p-9.png" alt="" width="600" height="600" loading="lazy"></div><h3>Clay tea cup</h3><p>$26</p></li>
+    </ul>
+  </section>
+
+</main>
+</div>
+
+<footer class="footer">
+  <div class="footer__in">
+    <a href="#top" class="logo">Akezo</a>
+    <p>By appointment · <a href="mailto:hello@akezo.com">hello@akezo.com</a></p>
+    <p>© 2026 Akezo, a Hisaki Setai company</p>
+  </div>
+</footer>
+
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function show(t){tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});t.focus()}
+tabs.forEach((t,i)=>{t.onclick=()=>show(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)show(tabs[(i+d+tabs.length)%tabs.length])}});
+</script>
+</body>
+</html>
