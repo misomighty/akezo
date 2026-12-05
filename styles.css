@@ -33,7 +33,7 @@ p{max-width:60ch;text-wrap:pretty}
 
 /* Hero */
 .hero{position:relative;min-height:90vh;min-height:90svh;display:grid;grid-template-rows:auto 1fr;color:#fff;
-  background:linear-gradient(rgb(40 26 18 / .45),rgb(40 26 18 / .55)),url(img/hero.jpg) center/cover}
+  background:linear-gradient(rgb(40 26 18 / .45),rgb(40 26 18 / .55)),url(img/hero.jpg?v=3) center/cover}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:24px var(--pad)}
 .nav ul{display:flex;gap:clamp(12px,3vw,32px);align-items:center;list-style:none;padding:0;font-size:.9rem}
 .nav a{text-decoration:none}
