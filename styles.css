@@ -1,8 +1,8 @@
 /* Tokens (from the two reference images; swap when the brand kit lands) */
 :root{
   --terracotta:#9C5F45; --terracotta-d:#84503A;
-  --blush:#C8AF8A; --beige:#D6C2A2; --sand:#B39874; --video:#C3A983; /* sampled from the hero video */
-  --espresso:#3A2A22; --muted:#4F3E33; --cream:#FBF7F2;
+  --blush:#F7F1EE; --beige:#EFE3D6; --sand:#E6D8C8; --video:#C3A983; /* sampled from the hero video */
+  --espresso:#3A2A22; --muted:#6E5E55; --cream:#FBF7F2;
   --f-display:"Cormorant Garamond",Georgia,serif;
   --f-head:"Lora",Georgia,serif;
   --f-body:"Jost",system-ui,sans-serif;
@@ -15,7 +15,7 @@
 *{margin:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font:300 1rem/1.65 var(--f-body);color:var(--espresso);background:var(--terracotta);-webkit-font-smoothing:antialiased}
+body{font:300 1rem/1.65 var(--f-body);color:var(--espresso);background:var(--video);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-weight:400;line-height:1.15;text-wrap:balance}
@@ -46,7 +46,7 @@ p{max-width:60ch;text-wrap:pretty}
 .hero__body{align-self:center;padding:0 var(--pad) 64px;display:grid;justify-items:start;gap:20px;max-width:min(700px,52%)}
 .eyebrow{border:1px solid var(--espresso);border-radius:99px;padding:.4em 1.2em;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
 .hero h1{font:italic 500 clamp(2.6rem,1.6rem + 3.6vw,4.4rem)/1.08 var(--f-display)}
-.hero__lede{font-size:clamp(.95rem,.9rem + .3vw,1.1rem);color:var(--muted);max-width:46ch}
+.hero__lede{font-size:clamp(.95rem,.9rem + .3vw,1.1rem);color:#4F3E33;max-width:46ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 
 /* Framed sheet: blush content between thick terracotta bands */
@@ -107,7 +107,7 @@ p{max-width:60ch;text-wrap:pretty}
 .prod p{font-size:.9rem;color:var(--muted)}
 
 /* Footer */
-.footer{background:var(--terracotta);color:#fff}
+.footer{background:var(--video);color:var(--espresso)}
 .footer__in{max-width:var(--max);margin-inline:auto;padding:40px var(--pad);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;font-size:.85rem}
 .footer p{opacity:.85}
 
