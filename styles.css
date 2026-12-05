@@ -93,8 +93,8 @@ p{max-width:60ch;text-wrap:pretty}
 @media (min-width:720px){.pkg{grid-template-columns:1fr 1fr;gap:56px}}
 
 /* Products: transparent cutouts on soft tiles */
-.tile{aspect-ratio:1;background:var(--beige);border-radius:12px;display:grid;place-items:center;padding:14%}
-.tile img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 12px rgb(58 42 34 / .15));transition:transform .3s}
+.tile{aspect-ratio:1;background:var(--beige);border-radius:12px;display:grid;place-items:center;padding:6%;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s} /* white-bg cutouts melt into the tile */
 .prod:hover .tile img{transform:translateY(-4px)}
 .prod h3{font:400 1rem var(--f-head);margin-top:14px}
 .prod p{font-size:.9rem;color:var(--muted)}
