@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Akezo · Japanese Massage Therapy</title>
+<meta name="theme-color" content="#3A2A22">
 <meta name="description" content="Akezo is a Japanese massage studio offering shiatsu, hot stone, kobido and reflexology treatments by appointment.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -125,6 +126,8 @@
 </main>
 </div>
 
+<a href="#book" class="fab" aria-label="Book an appointment">Book now</a>
+
 <footer class="footer">
   <div class="footer__in">
     <a href="#top" class="logo">Akezo</a>
@@ -137,6 +140,10 @@
 const tabs=[...document.querySelectorAll('[role=tab]')];
 function show(t){tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});t.focus()}
 tabs.forEach((t,i)=>{t.onclick=()=>show(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)show(tabs[(i+d+tabs.length)%tabs.length])}});
+const fab=document.querySelector('.fab'),book=document.getElementById('book');
+let pastHero=false,atBook=false;const upd=()=>fab.classList.toggle('on',pastHero&&!atBook);
+new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting;upd()}).observe(document.querySelector('.hero'));
+new IntersectionObserver(([e])=>{atBook=e.isIntersecting;upd()},{threshold:.2}).observe(book);
 </script>
 </body>
 </html>
