@@ -15,6 +15,10 @@
 <body>
 
 <header class="hero" id="top">
+  <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg?v=4" aria-hidden="true" tabindex="-1">
+    <source src="img/hero.webm?v=4" type="video/webm">
+    <source src="img/hero.mp4?v=4" type="video/mp4">
+  </video>
   <nav class="nav" aria-label="Main">
     <a href="#top" class="logo">Akezo</a>
     <ul>
@@ -137,6 +141,7 @@
 </footer>
 
 <script>
+const hv=document.querySelector('.hero__video');if(hv&&matchMedia('(prefers-reduced-motion: reduce)').matches)hv.remove();
 const tabs=[...document.querySelectorAll('[role=tab]')];
 function show(t){tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});t.focus()}
 tabs.forEach((t,i)=>{t.onclick=()=>show(t);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)show(tabs[(i+d+tabs.length)%tabs.length])}});
