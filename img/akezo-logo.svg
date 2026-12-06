@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="184 180 1082 296" role="img" aria-labelledby="akezo-t">
+  <title id="akezo-t">Akezo</title>
+  <g fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 452 L400 302 L400 452"/>
+    <path d="M473 302 V452 M606 302 L490 377 L606 452"/>
+    <path d="M664 302 H788 M664 377 H788 M664 452 H788"/>
+    <path d="M844 302 H992 L844 452 H992"/>
+    <ellipse cx="1132" cy="377" rx="108" ry="75"/>
+  </g>
+  <path d="M726 198 L766 246 H686 Z" fill="currentColor" stroke="currentColor" stroke-width="14" stroke-linejoin="round"/>
+</svg>

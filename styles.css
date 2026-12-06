@@ -43,6 +43,8 @@ p{max-width:60ch;text-wrap:pretty}
 .nav a{text-decoration:none}
 .nav li:not(:last-child){display:none}
 @media (min-width:720px){.nav li:not(:last-child){display:block}}
+.logo svg{height:30px;width:auto;display:block}
+.footer .logo svg{height:26px}
 .logo{display:inline-flex;align-items:center;min-height:44px;font:500 1.6rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
 .hero__body{align-self:center;padding:0 var(--pad) 64px var(--edge);display:grid;justify-items:start;gap:20px;max-width:calc(var(--edge) + min(600px,40vw))}
 .eyebrow{border:1px solid var(--espresso);border-radius:99px;padding:.4em 1.2em;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
