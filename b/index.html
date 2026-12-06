@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akezo · Layout B</title>
+<meta name="description" content="Akezo physiotherapy massage studio, alternate design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Shippori+Mincho:wght@400;500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, refined Japanese salon. IDEA: a printed salon leaflet.
+   PICTURE: wide inset hero photo with serif overlay. COLOUR/TYPE: off-white, oat beige, olive; spaced serif titles, light sans body.
+   LAYOUT: narrow centred column, images that bleed past it, olive reservation band. */
+:root{--bg:#F8F6F1;--oat:#ECE6DA;--olive:#5E5B3B;--olive-d:#4C4A2F;--ink:#3B382F;--muted:#6F6A5E;--line:#D9D2C3;
+  --f-title:"Cormorant Garamond",Georgia,serif;--f-jp:"Shippori Mincho","Cormorant Garamond",serif;--f-body:"Jost",system-ui,sans-serif;
+  --max:1080px;--pad:clamp(20px,5vw,56px);--section:clamp(72px,9vw,128px)}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+*{margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 15px/1.9 var(--f-body);letter-spacing:.02em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(100% - 2*var(--pad),var(--max));margin-inline:auto}
+.title{font:400 clamp(1.9rem,1.5rem + 1.4vw,2.6rem)/1.2 var(--f-title);letter-spacing:.12em;color:var(--ink)}
+.sub{font:400 .8rem var(--f-jp);letter-spacing:.14em;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.8em;min-height:44px;padding:0 1.6em;background:var(--olive);color:#fff;text-decoration:none;font:400 .8rem var(--f-body);letter-spacing:.16em;border:1px solid var(--olive);transition:background .2s}
+.btn:hover{background:var(--olive-d)}
+.btn--line{background:transparent;border-color:rgb(255 255 255 / .75);min-width:220px;justify-content:space-between}
+.btn--line:hover{background:rgb(255 255 255 / .08)}
+.btn--line::after{content:"›";font-size:1.1em}
+
+/* Header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink)}
+.logo svg{height:28px;width:auto;display:block}
+.mark{width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:italic 500 1rem var(--f-title);letter-spacing:0}
+.menu{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px);list-style:none;padding:0;font-size:.78rem;letter-spacing:.14em}
+.menu a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:760px){.menu li:not(:last-child){display:none}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden}
+.hero img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(30 26 18 / .55),rgb(30 26 18 / .1) 70%)}
+.hero h1{position:absolute;left:clamp(20px,5vw,56px);bottom:clamp(24px,7vw,72px);z-index:1;color:#fff;font:400 clamp(1.2rem,.9rem + 1.6vw,2.1rem)/1.8 var(--f-jp);letter-spacing:.16em}
+@media (max-width:600px){.hero img{aspect-ratio:4/5}}
+
+/* Concept */
+.concept{display:grid;gap:40px;padding-block:var(--section) 0}
+.concept__img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.concept__small{width:62%;aspect-ratio:4/3;object-fit:cover;margin:-48px 0 0 auto;position:relative;border:8px solid var(--bg)}
+.concept__text{display:grid;gap:18px;align-content:start;padding-inline:var(--pad)}
+.concept__lead{font:400 1.05rem/1.9 var(--f-jp);letter-spacing:.08em}
+.concept__text p:not(.concept__lead){color:var(--muted);max-width:44ch}
+@media (min-width:860px){
+  .concept{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px;align-items:start;
+    margin-left:max(0px,calc((100% - var(--max)) / 2 - var(--pad)));padding-right:var(--pad)}
+  .concept__pics{margin-left:calc(-1 * var(--pad))}
+  .concept__small{width:48%;margin:-72px 8% 0 auto}
+  .concept__text{padding:24px 0 0}
+}
+
+/* Features */
+.features{padding-top:var(--section)}
+.features .title{margin-bottom:40px}
+.feat-band{position:relative}
+.feat-band::before{content:"";position:absolute;inset:38% 0 0;background:var(--oat)}
+.feats{position:relative;display:grid;gap:28px;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0 0 48px}
+.feats img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.feats p{text-align:center;font:400 .82rem/1.8 var(--f-jp);letter-spacing:.06em;margin-top:16px}
+@media (max-width:700px){.feats{grid-template-columns:1fr;gap:36px;width:min(100% - 2*var(--pad),380px);margin-inline:auto}.feat-band::before{inset:15% 0 0}}
+
+/* Menu */
+.menu-sec{padding-top:var(--section);text-align:center}
+.menu-sec .sub{margin:8px 0 56px}
+.rows{list-style:none;padding:0;display:grid;gap:44px;max-width:820px;margin-inline:auto;text-align:left}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(20px,4vw,48px);align-items:center;padding-bottom:44px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0;padding-bottom:0}
+.row h3{font:400 1.1rem var(--f-jp);letter-spacing:.1em;margin-bottom:6px}
+.row .desc{color:var(--muted);font-size:.85rem;line-height:1.8}
+.row ul{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.row li{font-size:.75rem;letter-spacing:.08em;padding:3px 10px;background:var(--olive);color:#fff}
+.row img{width:100%;aspect-ratio:16/10;object-fit:cover}
+@media (max-width:640px){.row{grid-template-columns:1fr}.row img{order:-1}}
+
+/* Salon guide */
+.guide{margin-top:var(--section);position:relative}
+.guide::before{content:"";position:absolute;inset:56px 0 0;background:var(--oat)}
+.guide__in{position:relative;display:grid;gap:36px;padding-bottom:64px}
+.guide img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.guide .title{font-size:clamp(1.6rem,1.3rem + 1vw,2.1rem)}
+.guide dl{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;font-size:.85rem;margin-top:20px}
+.guide dt{color:var(--muted)}
+.guide small{display:block;margin-top:16px;color:var(--muted);font-size:.72rem}
+@media (min-width:860px){.guide__in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end}}
+
+/* Reservation */
+.reserve{background:var(--olive);color:#fff;text-align:center;padding-block:clamp(64px,8vw,104px)}
+.reserve .title{color:#fff;margin-bottom:12px}
+.reserve p{opacity:.85;font-size:.85rem;margin-bottom:36px}
+.reserve .acts{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+
+/* Footer */
+.foot{padding-block:48px 40px;display:grid;gap:28px;align-items:center;font-size:.8rem}
+.foot .logo svg{height:24px}
+.foot dl{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;color:var(--muted)}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;letter-spacing:.12em}
+.foot nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:860px){.foot{grid-template-columns:auto 1fr auto}}
+:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* A/B layout toggle */
+.ab{position:fixed;top:10px;left:10px;z-index:50;display:flex;padding:3px;border-radius:99px;background:rgb(255 255 255 / .92);box-shadow:0 2px 10px rgb(0 0 0 / .15);font:500 13px/1 system-ui,sans-serif}
+.ab a{display:grid;place-items:center;min-width:40px;height:36px;padding:0 12px;border-radius:99px;color:#3a2a22;text-decoration:none}
+.ab a[aria-current]{background:#3a2a22;color:#fff}
+.ab a:focus-visible{outline:2px solid #3a2a22;outline-offset:2px}
+@media (max-width:1299px){.top{padding-top:60px}}
+</style>
+</head>
+<body>
+<nav class="ab" aria-label="Layout version"><a href="../" title="Layout A">A</a><a href="./" aria-current="page" title="Layout B">B</a></nav>
+
+<header class="wrap top">
+  <a href="#" class="logo" aria-label="Akezo home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="184 180 1082 296" aria-hidden="true" focusable="false"> <g fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"> <path d="M210 452 L400 302 L400 452"/> <path d="M473 302 V452 M606 302 L490 377 L606 452"/> <path d="M664 302 H788 M664 377 H788 M664 452 H788"/> <path d="M844 302 H992 L844 452 H992"/> <ellipse cx="1132" cy="377" rx="108" ry="75"/> </g> <path d="M726 198 L766 246 H686 Z" fill="currentColor" stroke="currentColor" stroke-width="14" stroke-linejoin="round"/> </svg></a>
+  <ul class="menu">
+    <li><a href="#concept">Concept</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#access">Access</a></li>
+    <li><a href="#reserve" class="btn">Reservation</a></li>
+  </ul>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <img src="../img/hero.jpg" alt="Quiet treatment room with a paper lantern and massage bed" width="1376" height="768">
+    <h1>Step out of a busy day.<br>A quiet room made for your body.</h1>
+  </section>
+
+  <section class="concept" id="concept" aria-labelledby="c-h">
+    <div class="concept__pics">
+      <img class="concept__img" src="../img/about.jpg" alt="Sunlit treatment room with a futon and wooden stool" width="928" height="1152" loading="lazy">
+      <img class="concept__small" src="../img/book-3.jpg" alt="Tatami room with warm stones and tea" width="440" height="592" loading="lazy">
+    </div>
+    <div class="concept__text">
+      <h2 class="title" id="c-h">Concept</h2>
+      <p class="concept__lead">Physiotherapy massage in a private, quiet space. Rebalance body and mind, and leave feeling like yourself again.</p>
+      <p>Akezo means “opening up.” Every visit starts with an assessment of how you move and where you hold tension. From there, your therapist combines physio massage, lymphatic work and recovery techniques into a plan that fits your body.</p>
+      <p>Each room is private and calm, with natural wood, soft linen and warm light.</p>
+    </div>
+  </section>
+
+  <section class="features" aria-labelledby="f-h">
+    <div class="wrap"><h2 class="title" id="f-h">Features</h2></div>
+    <div class="feat-band"><ul class="wrap feats" role="list">
+      <li><img src="../img/book-1.jpg" alt="Cedar soaking tub" width="440" height="1200" loading="lazy" style="object-position:50% 62%"><p>Fully private rooms<br>for one guest at a time</p></li>
+      <li><img src="../img/p-1.jpg" alt="Amber bottle of massage oil" width="400" height="298" loading="lazy" style="object-fit:contain;background:#fff"><p>Gentle, natural oils<br>chosen for your skin</p></li>
+      <li><img src="../img/book-2.jpg" alt="Therapist working on a client's back" width="440" height="592" loading="lazy"><p>Licensed therapists<br>with a physio approach</p></li>
+    </ul></div>
+  </section>
+
+  <section class="wrap menu-sec" id="menu" aria-labelledby="m-h">
+    <h2 class="title" id="m-h">Menu</h2>
+    <p class="sub">Treatments grouped by body area</p>
+    <ul class="rows" role="list">
+      <li class="row"><div><h3>Assessment</h3><p class="desc">Profile setup and body data to plan your care, then a first session focused on your assessed target areas.</p><ul><li>Body assessment</li><li>Assessed target &amp; trial</li></ul></div><img src="../img/svc-1.jpg" alt="Therapist assessing a client's shoulders" width="440" height="390" loading="lazy"></li>
+      <li class="row"><div><h3>Head</h3><p class="desc">For migraine relief and hair and scalp reactivation.</p><ul><li>Head massage</li><li>Red light therapy</li></ul></div><img src="../img/svc-3.jpg" alt="Head and scalp massage" width="440" height="390" loading="lazy"></li>
+      <li class="row"><div><h3>Face</h3><p class="desc">Restful facial work to release tension and restore tone.</p><ul><li>Deep sleep facial</li><li>Restructuring</li><li>Red light therapy</li></ul></div><img src="../img/svc-5.jpg" alt="Facial massage with a jade roller" width="896" height="392" loading="lazy"></li>
+      <li class="row"><div><h3>Body</h3><p class="desc">From relaxation to intensive sport and injury recovery, including mobility training.</p><ul><li>Physio massage</li><li>Lymphatic drainage</li><li>Pre- and post-pregnancy</li><li>Oil massage</li><li>Preventative</li><li>Rehabilitation &amp; recovery</li><li>Red light therapy</li></ul></div><img src="../img/svc-2.jpg" alt="Warm stones along a client's back" width="440" height="390" loading="lazy"></li>
+    </ul>
+  </section>
+
+  <section class="guide" id="access" aria-labelledby="g-h">
+    <div class="wrap guide__in">
+      <img src="../img/svc-1.jpg" alt="" width="440" height="390" loading="lazy" style="object-position:30% 50%">
+      <div>
+        <h2 class="title" id="g-h">Salon guide</h2>
+        <dl>
+          <dt>Address</dt><dd>Studio address</dd>
+          <dt>Hours</dt><dd>10:00 to 20:00</dd>
+          <dt>Closed</dt><dd>Wednesdays</dd>
+          <dt>Contact</dt><dd>hello@akezo.com</dd>
+        </dl>
+        <small>Sample details, to be replaced.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserve" id="reserve" aria-labelledby="r-h">
+    <h2 class="title" id="r-h">Reservation</h2>
+    <p>Book online or send us a message. Every visit starts with an assessment.</p>
+    <div class="acts">
+      <a href="mailto:hello@akezo.com?subject=Question" class="btn btn--line">Contact</a>
+      <a href="https://www.gowabi.com/en/provider/hisaki-seitai-and-wellness" target="_blank" rel="noopener" class="btn btn--line">Reservation</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <a href="#" class="logo" aria-label="Akezo home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="184 180 1082 296" aria-hidden="true" focusable="false"> <g fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"> <path d="M210 452 L400 302 L400 452"/> <path d="M473 302 V452 M606 302 L490 377 L606 452"/> <path d="M664 302 H788 M664 377 H788 M664 452 H788"/> <path d="M844 302 H992 L844 452 H992"/> <ellipse cx="1132" cy="377" rx="108" ry="75"/> </g> <path d="M726 198 L766 246 H686 Z" fill="currentColor" stroke="currentColor" stroke-width="14" stroke-linejoin="round"/> </svg></a>
+  <dl><dt>Hours</dt><dd>10:00 to 20:00 · Closed Wednesdays</dd><dt>Email</dt><dd>hello@akezo.com</dd></dl>
+  <nav aria-label="Footer"><a href="#concept">Concept</a><a href="#menu">Menu</a><a href="#access">Access</a><a href="#reserve" class="btn">Reservation</a></nav>
+</footer>
+</body>
+</html>
